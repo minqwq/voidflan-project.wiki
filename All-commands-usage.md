@@ -7,6 +7,7 @@ Do nothing
 Useless progress bar  
   
 `time` Will show current time  
+  
 `time --help` Will show this tool's command options  
 `time --no-date` Will show current time but not show date  
 `time --no-clk` Will show today's date  
