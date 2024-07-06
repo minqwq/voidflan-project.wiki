@@ -31,4 +31,12 @@ Useless progress bar
   
 `random` A lot of random tools  
   
-`perf` Hardware performance tools
+`perf` Hardware performance tools  
+  
+`notepad` Text editor  
+  
+`musicplayer` Play music  
+  
+`imgview` wip  
+  
+`caesar` Useful caesar encryption and decryption tools
