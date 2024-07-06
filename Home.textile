@@ -4,4 +4,4 @@ This system is just improved for fun
 i dont know python so much
 
 | Main page
-|- All commands list
+|- All commands usage
